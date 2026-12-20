@@ -6,6 +6,8 @@
 **Date:** 2026-May-24
 **branch:** main
 
+> **Status:** working prototype, built in a few days in May 2026 and tested on a real home search. It works, but it is not production-hardened.
+
 This Claude Code project turns a plain-language home wishlist into a ranked, researched
 shortlist of for-sale properties. You declare your hard requirements and soft preferences
 (bedrooms, bathrooms, acres, price ceiling, zip codes, and what matters most), and the
